@@ -1,157 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Lima Pandawa Trip - Jelajahi Pulau Pramuka, Kepulauan Seribu. Paket snorkeling, island hopping, dan liburan menginap. Booking mudah melalui WhatsApp.">
-  <meta name="theme-color" content="#073b4c">
-  <title>Lima Pandawa Trip | Wisata Pulau Pramuka</title>
-  <style>
-    :root{--navy:#073b4c;--blue:#087e8b;--aqua:#dff6f3;--ink:#15313b;--muted:#607780;--paper:#f7fbfa;--white:#fff;--line:#e2eeeb}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.02em;color:var(--navy)}
-    .brandmark{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,#087e8b,#39b8ac);display:grid;place-items:center;color:white;font-size:20px}
-    .links{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:650;color:#45616a}.links a:hover{color:var(--blue)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:999px;background:var(--blue);color:white;font-weight:750;border:0;transition:.2s;cursor:pointer}.btn:hover{background:var(--navy);transform:translateY(-1px)}.btn.light{background:white;color:var(--navy)}.btn.outline{background:transparent;color:var(--navy);border:1px solid #b9d6d2}
-    .hero{position:relative;overflow:hidden;background:linear-gradient(110deg,rgba(4,42,57,.86),rgba(4,71,83,.45)),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=85') center/cover;color:white}
-    .hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.17);border-radius:50%;right:-140px;top:-190px;box-shadow:0 0 0 45px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03)}
-    .hero-inner{position:relative;z-index:1;min-height:610px;display:flex;align-items:center;padding:90px 0}
-    .hero-copy{max-width:680px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid rgba(255,255,255,.35);border-radius:99px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#d5f7f1}
-    h1{font-size:clamp(42px,6.5vw,76px);line-height:1.04;letter-spacing:-.045em;margin:22px 0}.hero p{font-size:18px;max-width:570px;color:#e2f0f0;margin:0 0 30px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-note{margin-top:25px;color:#d5e9e8;font-size:13px}
-    section{padding:82px 0}.section-head{max-width:650px;margin-bottom:34px}.kicker{color:var(--blue);font-size:12px;font-weight:850;letter-spacing:.15em;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:10px 0 13px}.section-head p{color:var(--muted);margin:0}
-    .intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.intro-photo{min-height:390px;border-radius:26px;background:url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:0 20px 55px rgba(7,59,76,.12);position:relative}
-    .photo-tag{position:absolute;left:20px;bottom:20px;background:white;border-radius:15px;padding:13px 17px;font-weight:800;color:var(--navy);box-shadow:0 10px 30px rgba(0,0,0,.12)}.intro-copy h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:10px 0 18px}.intro-copy p{color:var(--muted)}
-    .ticks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:24px}.tick{display:flex;gap:9px;align-items:center;font-weight:700;font-size:14px}.tick span{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--aqua);color:var(--blue);flex:none}
-    .soft{background:#edf7f5}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:21px;overflow:hidden;box-shadow:0 10px 30px rgba(7,59,76,.045)}.card-img{height:205px;background-size:cover;background-position:center}.card-body{padding:22px}.card h3{margin:0 0 8px;color:var(--navy);font-size:20px}.card p{margin:0;color:var(--muted);font-size:14px}.card-foot{margin-top:18px;padding-top:15px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;font-weight:750;color:var(--blue)}
-    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.feature{background:white;border:1px solid var(--line);padding:22px;border-radius:18px}.feature-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:14px;background:var(--aqua);font-size:21px}.feature h3{font-size:16px;margin:13px 0 5px;color:var(--navy)}.feature p{font-size:13px;color:var(--muted);margin:0}
-    .gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:190px 190px;gap:14px}.gallery div{border-radius:18px;background-size:cover;background-position:center}.gallery .large{grid-row:span 2;background-image:url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1100&q=85')}.gallery .g2{background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85')}.gallery .g3{background-image:url('https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=900&q=85')}.gallery .g4{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85')}.gallery .g5{background-image:url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=85')}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}.step{padding:24px;border-radius:18px;background:white;border:1px solid var(--line)}.step-no{font-size:12px;color:var(--blue);font-weight:900;letter-spacing:.1em}.step h3{color:var(--navy);margin:8px 0}.step p{color:var(--muted);font-size:14px;margin:0}
-    .cta{background:linear-gradient(120deg,#073b4c,#087e8b);color:white;border-radius:28px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 10px;letter-spacing:-.03em}.cta p{margin:0;color:#d6eeee}
-    footer{background:#062f3c;color:#d3e4e5;padding:45px 0 25px}.footer-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-brand{font-weight:850;font-size:18px;color:white}.footer-grid p{color:#b5ccce;font-size:14px;max-width:360px}.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:30px;padding-top:18px;color:#9bb8bb;font-size:12px}
-    .wa-float{position:fixed;right:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#20bd69;color:white;font-size:25px;box-shadow:0 8px 25px rgba(0,0,0,.2)}
-    @media(max-width:800px){.links{display:none}.hero-inner{min-height:570px}.intro-grid{grid-template-columns:1fr;gap:30px}.intro-photo{min-height:300px}.cards{grid-template-columns:1fr 1fr}.features{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}.gallery .large{grid-row:span 2}.gallery .g5{display:none}.steps{grid-template-columns:1fr}.cta{padding:32px;align-items:flex-start;flex-direction:column}}
-    @media(max-width:520px){.wrap{width:min(100% - 30px,1120px)}.nav{height:66px}.brand{font-size:14px}.brandmark{width:36px;height:36px}.hero-inner{min-height:570px;padding:70px 0}.hero p{font-size:16px}section{padding:64px 0}.cards{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}.feature{padding:16px}.ticks{grid-template-columns:1fr}.gallery{gap:9px;grid-template-rows:145px 120px 120px}.cta{border-radius:20px}.wa-float{right:15px;bottom:15px}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lima Pandawa Trip - layanan perjalanan wisata Kepulauan Seribu berbasis Pulau Pramuka.">
+<title>Lima Pandawa Trip | Explore the Beauty of Thousand Islands</title>
+<style>
+:root{--navy:#092b40;--blue:#0d526c;--teal:#1596a6;--gold:#c49a52;--ink:#173346;--muted:#647786;--paper:#f5f8fa;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#092b40f2;color:#fff;z-index:5;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff22}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:1.5px}.brand small{display:block;color:#e2c58c;font-size:10px;letter-spacing:2px}nav .links{display:flex;gap:22px;font-size:14px;color:#e6eff3}
+.btn{display:inline-block;padding:12px 19px;border-radius:999px;background:var(--gold);color:#102e40;font-weight:700;border:0;cursor:pointer}.btn.outline{background:transparent;border:1px solid #ffffff88;color:#fff}
+.hero{color:white;background:linear-gradient(90deg,#06283bed,#073c50a8),url('images/snorkeling-pulau-pramuka.webp') center/cover;min-height:570px;display:flex;align-items:center}
+.hero .content{max-width:700px;padding:75px 0}.eyebrow{color:#e6c88e;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:16px 0}.hero p{font-size:18px;color:#e2edf1;max-width:590px}
+section{padding:76px 0}.section-head{max-width:680px;margin-bottom:30px}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:8px 0;color:var(--navy)}.section-head p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 28px #092b4010;border:1px solid #e5edf1}.card img{width:100%;height:190px;object-fit:cover;display:block}.card .body{padding:20px}.card h3{margin:0 0 8px;color:var(--navy)}.tag{font-size:11px;letter-spacing:1px;color:#9a7335;font-weight:bold;text-transform:uppercase}
+.band{background:var(--navy);color:#fff}.band h2{color:#fff}.band p{color:#d4e2e8}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.feature{padding:23px;border:1px solid #ffffff26;border-radius:16px;background:#ffffff08}.feature b{color:#e6c88e}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:#fff;padding:20px;border-radius:14px;border:1px solid #e4ebef}.num{font-weight:800;color:var(--gold);font-size:22px}
+form{background:#fff;padding:26px;border-radius:18px;box-shadow:0 8px 28px #092b4010;display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:13px;font-weight:700;color:var(--navy)}input,select,textarea{width:100%;padding:12px;border:1px solid #d7e1e7;border-radius:9px;margin-top:6px;font:inherit;background:white}textarea{min-height:100px;grid-column:1/-1}.full{grid-column:1/-1}.note{font-size:12px;color:var(--muted)}
+footer{background:#061f30;color:#d7e4e9;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.gold{color:#e6c88e}
+@media(max-width:760px){nav .links{display:none}.cards,.features{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{min-height:520px}form{grid-template-columns:1fr}textarea,.full{grid-column:auto}section{padding:55px 0}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap nav">
-      <a class="brand" href="#home"><span class="brandmark">🌊</span><span>LIMA PANDAWA TRIP</span></a>
-      <nav class="links" aria-label="Navigasi utama">
-        <a href="#tentang">Tentang</a><a href="#paket">Paket Wisata</a><a href="#fasilitas">Fasilitas</a><a href="#galeri">Galeri</a>
-      </nav>
-      <a class="btn" href="https://wa.me/6285719178508?text=Halo%20Lima%20Pandawa%20Trip%2C%20saya%20ingin%20bertanya%20paket%20wisata%20Pulau%20Pramuka." target="_blank" rel="noopener">Hubungi Kami ↗</a>
-    </div>
-  </header>
+<header><div class="wrap"><nav><a class="brand" href="#">LIMA PANDAWA TRIP<small>EXPLORE • DISCOVER • EXPERIENCE</small></a><div class="links"><a href="#paket">Paket Wisata</a><a href="#galeri">Galeri</a><a href="#tentang">Tentang</a><a href="#booking">Booking</a></div><a class="btn" href="https://wa.me/6285719178508">Hubungi Kami</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap"><div class="content"><div class="eyebrow">Pulau Pramuka • Kepulauan Seribu</div><h1>Temukan Cerita Indah di Kepulauan Seribu</h1><p>Rencanakan perjalanan bahari, island hopping, snorkeling, dan liburan bersama keluarga atau komunitas dengan koordinasi tim Lima Pandawa Trip.</p><a class="btn" href="#booking">Rencanakan Perjalanan</a> <a class="btn outline" href="#paket">Jelajahi Paket</a></div></div></div>
+<section id="tentang"><div class="wrap"><div class="section-head"><div class="eyebrow">Tentang Lima Pandawa Trip</div><h2>Perjalanan nyaman, pengalaman berkesan.</h2><p>Berbasis operasional di Pulau Pramuka, kami membantu merencanakan perjalanan wisata Kepulauan Seribu melalui koordinasi tim dan mitra lokal. Ketersediaan layanan dikonfirmasi sebelum pemesanan dinyatakan final.</p></div><div class="features"><div class="feature"><b>Rencana yang jelas</b><p>Informasi paket, itinerary, fasilitas, dan ketentuan disampaikan sebelum pembayaran.</p></div><div class="feature"><b>Koordinasi lokal</b><p>Berkoordinasi dengan penyedia transportasi, penginapan, konsumsi, dan aktivitas.</p></div><div class="feature"><b>Keselamatan utama</b><p>Pelaksanaan aktivitas mengikuti kondisi cuaca, arahan operator, dan prosedur keselamatan.</p></div></div></div></section>
+<section id="paket"><div class="wrap"><div class="section-head"><div class="eyebrow">Pilihan perjalanan</div><h2>Temukan paket yang sesuai</h2><p>Pilih inspirasi perjalanan. Rincian harga dan fasilitas akan disesuaikan dengan tanggal, jumlah peserta, titik keberangkatan, serta konfirmasi mitra.</p></div><div class="cards">
+<article class="card"><img src="images/snorkeling-pulau-pramuka.webp" alt="Dokumentasi snorkeling dengan ikan dan terumbu karang"><div class="body"><div class="tag">Bahari & edukasi</div><h3>Pramuka Adventure</h3><p class="muted">Pilihan perjalanan Pulau Pramuka, snorkeling, island hopping, dan aktivitas edukasi sesuai ketersediaan.</p><a class="btn" href="#booking" onclick="pick('Pramuka Adventure')">Tanya Paket</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Pantai tropis"><div class="body"><div class="tag">Pantai & pulau</div><h3>Tidung Holiday</h3><p class="muted">Inspirasi wisata Pulau Tidung, pantai, dan aktivitas lokal berdasarkan jadwal dan kondisi.</p><a class="btn" href="#booking" onclick="pick('Tidung Holiday')">Tanya Paket</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=900&q=80" alt="Pulau dan laut"><div class="body"><div class="tag">Liburan santai</div><h3>Pari Escape</h3><p class="muted">Wisata pantai dan kegiatan bahari di Pulau Pari sesuai konfirmasi operator.</p><a class="btn" href="#booking" onclick="pick('Pari Escape')">Tanya Paket</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=900&q=80" alt="Kepulauan tropis"><div class="body"><div class="tag">Island hopping</div><h3>Harapan Explorer</h3><p class="muted">Jelajahi pilihan pulau sekitar Pulau Harapan dengan rencana perjalanan yang dikonfirmasi.</p><a class="btn" href="#booking" onclick="pick('Harapan Explorer')">Tanya Paket</a></div></article>
+<article class="card"><img src="images/rombongan-di-perahu.webp" alt="Rombongan wisatawan di atas perahu"><div class="body"><div class="tag">Custom group</div><h3>Family & Group Trip</h3><p class="muted">Rencana perjalanan keluarga, komunitas, sekolah, dan perusahaan berdasarkan kebutuhan grup.</p><a class="btn" href="#booking" onclick="pick('Family & Group Trip')">Tanya Paket</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Pemandangan liburan"><div class="body"><div class="tag">Rencana khusus</div><h3>Custom Island Trip</h3><p class="muted">Sampaikan destinasi, durasi, jumlah peserta, dan aktivitas yang diinginkan.</p><a class="btn" href="#booking" onclick="pick('Custom Island Trip')">Tanya Paket</a></div></article>
+</div></div></section>
 
-  <main>
-    <section class="hero" id="home" style="padding:0">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <span class="eyebrow">✦ Liburan Pulau Pramuka · Kepulauan Seribu</span>
-          <h1>Temukan Cerita Indah di Pulau Pramuka.</h1>
-          <p>Nikmati laut biru, serunya snorkeling, dan momen kebersamaan di Kepulauan Seribu. Rencanakan liburanmu bersama Lima Pandawa Trip.</p>
-          <div class="hero-actions">
-            <a class="btn light" href="https://wa.me/6285719178508?text=Halo%20Lima%20Pandawa%20Trip%2C%20saya%20ingin%20booking%20wisata%20Pulau%20Pramuka." target="_blank" rel="noopener">Pesan via WhatsApp →</a>
-            <a class="btn outline" style="color:white;border-color:rgba(255,255,255,.55)" href="#paket">Lihat Paket Wisata</a>
-          </div>
-          <div class="hero-note">Perjalanan lebih mudah · Momen lebih berkesan</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="tentang">
-      <div class="wrap intro-grid">
-        <div class="intro-photo"><div class="photo-tag">🏝️ Pulau Pramuka, Kepulauan Seribu</div></div>
-        <div class="intro-copy">
-          <span class="kicker">Kenali Lima Pandawa Trip</span>
-          <h2>Saatnya rehat sejenak dan menikmati alam.</h2>
-          <p>Pulau Pramuka menawarkan suasana pulau yang cocok untuk liburan bersama keluarga, sahabat, maupun rombongan. Jelajahi pesona bawah laut, nikmati suasana pantai, dan ciptakan kenangan baru.</p>
-          <p>Lima Pandawa Trip siap membantu merencanakan perjalananmu agar lebih praktis dan menyenangkan.</p>
-          <div class="ticks">
-            <div class="tick"><span>✓</span> Pilihan paket fleksibel</div>
-            <div class="tick"><span>✓</span> Cocok untuk rombongan</div>
-            <div class="tick"><span>✓</span> Aktivitas seru di laut</div>
-            <div class="tick"><span>✓</span> Booking mudah via WhatsApp</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="soft" id="paket">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">Paket wisata</span><h2>Pilih pengalaman liburanmu.</h2><p>Hubungi kami untuk informasi harga, pilihan tanggal, dan ketersediaan paket terbaru.</p></div>
-        <div class="cards">
-          <article class="card">
-            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=900&q=85')"></div>
-            <div class="card-body"><h3>One Day Trip</h3><p>Liburan singkat untuk menikmati suasana Pulau Pramuka dan aktivitas pilihan dalam satu hari.</p><div class="card-foot"><span>Tanya harga paket</span><a href="https://wa.me/6285719178508?text=Halo%2C%20saya%20tertarik%20paket%20One%20Day%20Trip." target="_blank" rel="noopener">Detail →</a></div></div>
-          </article>
-          <article class="card">
-            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85')"></div>
-            <div class="card-body"><h3>Paket Menginap</h3><p>Lebih banyak waktu untuk bersantai, menikmati pulau, dan menghabiskan waktu bersama.</p><div class="card-foot"><span>Tanya harga paket</span><a href="https://wa.me/6285719178508?text=Halo%2C%20saya%20tertarik%20paket%20Menginap." target="_blank" rel="noopener">Detail →</a></div></div>
-          </article>
-          <article class="card">
-            <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=85')"></div>
-            <div class="card-body"><h3>Paket Snorkeling</h3><p>Jelajahi keindahan bawah laut dan nikmati pengalaman seru di perairan Kepulauan Seribu.</p><div class="card-foot"><span>Tanya harga paket</span><a href="https://wa.me/6285719178508?text=Halo%2C%20saya%20tertarik%20paket%20Snorkeling." target="_blank" rel="noopener">Detail →</a></div></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="fasilitas">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">Fasilitas perjalanan</span><h2>Hal penting untuk liburan yang nyaman.</h2><p>Fasilitas dapat disesuaikan dengan paket dan kesepakatan saat pemesanan. Konfirmasi detailnya kepada tim kami.</p></div>
-        <div class="features">
-          <div class="feature"><div class="feature-icon">⛴️</div><h3>Transportasi Kapal</h3><p>Perjalanan menuju dan dari Pulau Pramuka sesuai paket.</p></div>
-          <div class="feature"><div class="feature-icon">🏡</div><h3>Penginapan</h3><p>Pilihan akomodasi untuk paket wisata menginap.</p></div>
-          <div class="feature"><div class="feature-icon">🍽️</div><h3>Konsumsi</h3><p>Pilihan makan sesuai rincian paket perjalanan.</p></div>
-          <div class="feature"><div class="feature-icon">🤿</div><h3>Snorkeling</h3><p>Aktivitas menikmati keindahan bawah laut.</p></div>
-          <div class="feature"><div class="feature-icon">📸</div><h3>Dokumentasi</h3><p>Abadikan momen perjalanan bersama rombongan.</p></div>
-          <div class="feature"><div class="feature-icon">🧭</div><h3>Wisata Pulau</h3><p>Jelajahi pilihan spot dan aktivitas di sekitar pulau.</p></div>
-          <div class="feature"><div class="feature-icon">👨‍👩‍👧‍👦</div><h3>Rombongan</h3><p>Cocok untuk keluarga, teman, komunitas, dan kantor.</p></div>
-          <div class="feature"><div class="feature-icon">💬</div><h3>Bantuan Booking</h3><p>Konsultasikan jadwal dan kebutuhan perjalanan via WhatsApp.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="soft" id="galeri">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">Galeri inspirasi</span><h2>Bayangkan serunya liburan di laut.</h2><p>Ganti foto-foto contoh ini dengan dokumentasi asli perjalanan Lima Pandawa Trip agar galeri makin meyakinkan.</p></div>
-        <div class="gallery"><div class="large"></div><div class="g2"></div><div class="g3"></div><div class="g4"></div><div class="g5"></div></div>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">Cara pemesanan</span><h2>Booking praktis dalam tiga langkah.</h2></div>
-        <div class="steps">
-          <div class="step"><div class="step-no">LANGKAH 01</div><h3>Pilih paket</h3><p>Tentukan jenis perjalanan, tanggal, dan jumlah peserta.</p></div>
-          <div class="step"><div class="step-no">LANGKAH 02</div><h3>Konsultasi via WhatsApp</h3><p>Tanyakan harga, fasilitas, jadwal kapal, dan ketersediaan.</p></div>
-          <div class="step"><div class="step-no">LANGKAH 03</div><h3>Konfirmasi booking</h3><p>Ikuti instruksi tim Lima Pandawa Trip untuk menyelesaikan pemesanan.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section style="padding-top:0">
-      <div class="wrap">
-        <div class="cta"><div><h2>Siap menjelajahi Pulau Pramuka?</h2><p>Ceritakan rencana liburanmu. Kami bantu siapkan perjalanan yang sesuai.</p></div><a class="btn light" href="https://wa.me/6285719178508?text=Halo%20Lima%20Pandawa%20Trip%2C%20saya%20ingin%20konsultasi%20liburan%20ke%20Pulau%20Pramuka." target="_blank" rel="noopener">Chat WhatsApp ↗</a></div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div class="footer-grid">
-        <div><div class="footer-brand">🌊 LIMA PANDAWA TRIP</div><p>Teman perjalanan untuk menikmati pesona Pulau Pramuka dan Kepulauan Seribu.</p></div>
-        <div><strong>Hubungi kami</strong><p>WhatsApp: 0857-1917-8508</p><a class="btn" href="https://wa.me/6285719178508" target="_blank" rel="noopener">Mulai Chat ↗</a></div>
-        <div class="footer-links"><a href="#home">Beranda</a><a href="#paket">Paket Wisata</a><a href="#fasilitas">Fasilitas</a><a href="#galeri">Galeri</a></div>
-      </div>
-      <div class="copyright">© <span id="year"></span> Lima Pandawa Trip. Semua hak dilindungi.</div>
-    </div>
-  </footer>
-  <a class="wa-float" aria-label="Chat WhatsApp Lima Pandawa Trip" href="https://wa.me/6285719178508?text=Halo%20Lima%20Pandawa%20Trip." target="_blank" rel="noopener">☏</a>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<section id="galeri"><div class="wrap"><div class="section-head"><div class="eyebrow">Dokumentasi asli</div><h2>Keseruan perjalanan bersama Lima Pandawa Trip</h2><p>Foto dokumentasi yang dikirim untuk website Lima Pandawa Trip.</p></div><div class="cards"><article class="card"><img src="images/snorkeling-pulau-pramuka.webp" alt="Snorkeling bersama ikan di bawah laut"><div class="body"><div class="tag">Dokumentasi snorkeling</div><h3>Jelajah bawah laut</h3><p class="muted">Pengalaman snorkeling dan menikmati kehidupan bawah laut.</p></div></article><article class="card"><img src="images/rombongan-di-perahu.webp" alt="Rombongan wisatawan di perahu"><div class="body"><div class="tag">Dokumentasi perjalanan</div><h3>Trip bersama rombongan</h3><p class="muted">Momen perjalanan wisata bersama teman dan keluarga.</p></div></article></div></div></section>
+<section class="band"><div class="wrap"><div class="section-head"><div class="eyebrow">Cara pemesanan</div><h2>Booking dalam beberapa langkah</h2><p>Permintaan melalui website akan diteruskan ke WhatsApp admin untuk pengecekan jadwal, harga, dan ketersediaan mitra.</p></div><div class="steps"><div class="step"><div class="num">01</div><b>Pilih paket</b><p class="muted">Tentukan destinasi dan durasi.</p></div><div class="step"><div class="num">02</div><b>Kirim kebutuhan</b><p class="muted">Isi tanggal dan jumlah peserta.</p></div><div class="step"><div class="num">03</div><b>Konfirmasi admin</b><p class="muted">Admin cek vendor dan kirim penawaran.</p></div><div class="step"><div class="num">04</div><b>Booking dikonfirmasi</b><p class="muted">Ikuti instruksi pembayaran dan terima detail perjalanan.</p></div></div></div></section>
+<section id="booking"><div class="wrap"><div class="section-head"><div class="eyebrow">Reservasi & konsultasi</div><h2>Mulai rencanakan liburanmu</h2><p>Isi formulir berikut. Tombol akan membuka WhatsApp dengan ringkasan permintaan, bukan melakukan pembayaran otomatis.</p></div>
+<form id="bookingForm">
+<label>Nama lengkap<input id="name" required placeholder="Nama pemesan"></label>
+<label>Nomor WhatsApp<input id="phone" required placeholder="Nomor yang bisa dihubungi"></label>
+<label>Destinasi<select id="destination"><option>Pulau Pramuka</option><option>Pulau Tidung</option><option>Pulau Pari</option><option>Pulau Harapan</option><option>Pulau Untung Jawa</option><option>Destinasi lainnya</option></select></label>
+<label>Paket<select id="package"><option>Pramuka Adventure</option><option>Tidung Holiday</option><option>Pari Escape</option><option>Harapan Explorer</option><option>Family & Group Trip</option><option>Custom Island Trip</option></select></label>
+<label>Tanggal rencana<input id="date" type="date" required></label>
+<label>Jumlah peserta<input id="people" type="number" min="1" max="200" required placeholder="Contoh: 4"></label>
+<label class="full">Catatan / kebutuhan khusus<textarea id="notes" placeholder="Durasi, titik keberangkatan, kebutuhan rombongan, atau pertanyaan"></textarea></label>
+<div class="full"><button class="btn" type="submit">Kirim Permintaan via WhatsApp</button><p class="note">Dengan mengirim formulir, Anda meminta admin menghubungi Anda untuk konsultasi. Pemesanan belum terkonfirmasi sampai jadwal, harga, vendor, dan pembayaran disetujui.</p></div>
+</form></div></section>
+</main>
+<footer><div class="wrap foot"><div><b class="gold">LIMA PANDAWA TRIP</b><div>Explore the Beauty of Thousand Islands</div><small>Basis operasional: Pulau Pramuka, Kepulauan Seribu</small></div><div><b>Reservasi</b><br><a href="https://wa.me/6285719178508">WhatsApp 0857-1917-8508</a><br><small>Harga dan ketersediaan berdasarkan konfirmasi admin.</small></div><div><small>© <span id="year"></span> Lima Pandawa Trip. All rights reserved.</small></div></div></footer>
+<script>
+function pick(value){document.getElementById('package').value=value;}
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Halo Lima Pandawa Trip, saya ingin konsultasi pemesanan.%0A%0ANama: ${encodeURIComponent(v('name'))}%0AWhatsApp: ${encodeURIComponent(v('phone'))}%0ADestinasi: ${encodeURIComponent(v('destination'))}%0APaket: ${encodeURIComponent(v('package'))}%0ATanggal: ${encodeURIComponent(v('date'))}%0AJumlah peserta: ${encodeURIComponent(v('people'))}%0ACatatan: ${encodeURIComponent(v('notes'))}%0A%0AMohon informasi harga dan ketersediaan. Terima kasih.`;
+ window.open('https://wa.me/6285719178508?text='+msg,'_blank');
+});
+</script>
+</body></html>
