@@ -53,7 +53,87 @@ section{padding:76px 0}.section-head{max-width:680px;margin-bottom:30px}.section
 form{background:#fff;padding:26px;border-radius:18px;box-shadow:0 8px 28px #092b4010;display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:13px;font-weight:700;color:var(--navy)}input,select,textarea{width:100%;padding:12px;border:1px solid #d7e1e7;border-radius:9px;margin-top:6px;font:inherit;background:white}textarea{min-height:100px;grid-column:1/-1}.full{grid-column:1/-1}.note{font-size:12px;color:var(--muted)}
 footer{background:#061f30;color:#d7e4e9;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.gold{color:#e6c88e}
 @media(max-width:760px){nav .links{display:none}.cards,.features{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{min-height:520px}form{grid-template-columns:1fr}textarea,.full{grid-column:auto}section{padding:55px 0}}
-</style>
+/* RESPONSIVE MOBILE LIMA PANDAWA TRIP */
+@media screen and (max-width: 768px) {
+  .wrap {
+    width: 92%;
+    max-width: 100%;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .links a {
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 45px 0;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .cards,
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    height: 210px;
+    object-fit: cover;
+  }
+
+  .section-head h2 {
+    font-size: 25px;
+  }
+
+  .btn {
+    display: inline-block;
+    margin: 5px 0;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .foot {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .section-head h2 {
+    font-size: 22px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+}</style>
 </head>
 <body>
 <header><div class="wrap"><nav><a class="brand" href="#">LIMA PANDAWA TRIP<small>EXPLORE • DISCOVER • EXPERIENCE</small></a><div class="links"><a href="#paket">Paket Wisata</a><a href="#galeri">Galeri</a><a href="#tentang">Tentang</a><a href="#booking">Booking</a></div><a class="btn" href="https://wa.me/6285719178508" target="_blank" rel="noopener">Hubungi Kami</a>
