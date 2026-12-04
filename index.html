@@ -36,10 +36,13 @@ nav {
 }
 
 .hero {
-.btn:hover {
-  background: #f5d99f;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px #00000025;
+  color: white;
+  background:
+    linear-gradient(90deg, #06283bf2, #073c5080),
+    url('images/snorkeling-pulau-pramuka.webp') center/cover;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
 }
 
 .btn.outline:hover {
@@ -158,6 +161,11 @@ footer{background:#061f30;color:#d7e4e9;padding:35px 0}.foot{display:flex;justif
 </head>
 <body>
 <header><div class="wrap"><nav><a class="brand" href="#">LIMA PANDAWA TRIP<small>EXPLORE • DISCOVER • EXPERIENCE</small></a><div class="links"><a href="#paket">Paket Wisata</a><a href="#galeri">Galeri</a><a href="#tentang">Tentang</a><a href="#booking">Booking</a></div><a class="btn" href="https://wa.me/6285719178508" target="_blank" rel="noopener">Hubungi Kami</a>
+</nav>
+</div>
+</header>
+
+<main>
 <div class="hero"><div class="wrap"><div class="content"><div class="eyebrow">Pulau Pramuka • Kepulauan Seribu</div><h1>Temukan Cerita Indah di Kepulauan Seribu</h1><p>Rencanakan perjalanan bahari, island hopping, snorkeling, dan liburan bersama keluarga atau komunitas dengan koordinasi tim Lima Pandawa Trip.</p><a class="btn" href="#booking">Rencanakan Perjalanan</a> <a class="btn outline" href="#paket">Jelajahi Paket</a></div></div></div>
 <section id="tentang"><div class="wrap"><div class="section-head"><div class="eyebrow">Tentang Lima Pandawa Trip</div><h2>Perjalanan nyaman, pengalaman berkesan.</h2><p>Berbasis operasional di Pulau Pramuka, kami membantu merencanakan perjalanan wisata Kepulauan Seribu melalui koordinasi tim dan mitra lokal. Ketersediaan layanan dikonfirmasi sebelum pemesanan dinyatakan final.</p></div><div class="features"><div class="feature"><b>Rencana yang jelas</b><p>Informasi paket, itinerary, fasilitas, dan ketentuan disampaikan sebelum pembayaran.</p></div><div class="feature"><b>Koordinasi lokal</b><p>Berkoordinasi dengan penyedia transportasi, penginapan, konsumsi, dan aktivitas.</p></div><div class="feature"><b>Keselamatan utama</b><p>Pelaksanaan aktivitas mengikuti kondisi cuaca, arahan operator, dan prosedur keselamatan.</p></div></div></div></section>
 <section id="paket"><div class="wrap"><div class="section-head"><div class="eyebrow">Pilihan perjalanan</div><h2>Temukan paket yang sesuai</h2><p>Pilih inspirasi perjalanan. Rincian harga dan fasilitas akan disesuaikan dengan tanggal, jumlah peserta, titik keberangkatan, serta konfirmasi mitra.</p></div><div class="cards">
@@ -220,7 +228,14 @@ footer{background:#061f30;color:#d7e4e9;padding:35px 0}.foot{display:flex;justif
 
 <section id="galeri"><div class="wrap"><div class="section-head"><div class="eyebrow">Dokumentasi asli</div><h2>Keseruan perjalanan bersama Lima Pandawa Trip</h2><p>Foto dokumentasi yang dikirim untuk website Lima Pandawa Trip.</p></div><div class="cards"><article class="card"><img src="images/snorkeling-pulau-pramuka.webp" alt="Snorkeling bersama ikan di bawah laut"><div class="body"><div class="tag">Dokumentasi snorkeling</div><h3>Jelajah bawah laut</h3><p class="muted">Pengalaman snorkeling dan menikmati kehidupan bawah laut.</p></div></article><article class="card"><img src="images/rombongan-di-perahu.webp" alt="Rombongan wisatawan di perahu"><div class="body"><div class="tag">Dokumentasi perjalanan</div><h3>Trip bersama rombongan</h3><p class="muted">Momen perjalanan wisata bersama teman dan keluarga.</p></div></article></div></div></section>
 <section class="band"><div class="wrap"><div class="section-head"><div class="eyebrow">Cara pemesanan</div><h2>Booking dalam beberapa langkah</h2><p>Permintaan melalui website akan diteruskan ke WhatsApp admin untuk pengecekan jadwal, harga, dan ketersediaan mitra.</p></div><div class="steps"><div class="step"><div class="num">01</div><b>Pilih paket</b><p class="muted">Tentukan destinasi dan durasi.</p></div><div class="step"><div class="num">02</div><b>Kirim kebutuhan</b><p class="muted">Isi tanggal dan jumlah peserta.</p></div><div class="step"><div class="num">03</div><b>Konfirmasi admin</b><p class="muted">Admin cek vendor dan kirim penawaran.</p></div><div class="step"><div class="num">04</div><b>Booking dikonfirmasi</b><p class="muted">Ikuti instruksi pembayaran dan terima detail perjalanan.</p></div></div></div></section>
-<section sss
+<section id="booking">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Reservasi & konsultasi</div>
+      <h2>Mulai Rencanakan Liburanmu</h2>
+      <p>Isi formulir berikut untuk konsultasi perjalanan bersama Lima Pandawa Trip.</p>
+    </div>
+    <form id="bookingForm">
 <label>Nama lengkap<input id="name" required placeholder="Nama pemesan"></label>
 <label>Nomor WhatsApp<input id="phone" required placeholder="Nomor yang bisa dihubungi"></label>
 <label>Destinasi<select id="destination"><option>Pulau Pramuka</option><option>Pulau Tidung</option><option>Pulau Pari</option><option>Pulau Harapan</option><option>Pulau Untung Jawa</option><option>Destinasi lainnya</option></select></label>
