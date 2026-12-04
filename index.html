@@ -76,7 +76,20 @@ section{padding:76px 0}.section-head{max-width:680px;margin-bottom:30px}.section
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:#fff;padding:20px;border-radius:14px;border:1px solid #e4ebef}.num{font-weight:800;color:var(--gold);font-size:22px}
 form{background:#fff;padding:26px;border-radius:18px;box-shadow:0 8px 28px #092b4010;display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:13px;font-weight:700;color:var(--navy)}input,select,textarea{width:100%;padding:12px;border:1px solid #d7e1e7;border-radius:9px;margin-top:6px;font:inherit;background:white}textarea{min-height:100px;grid-column:1/-1}.full{grid-column:1/-1}.note{font-size:12px;color:var(--muted)}
 footer{background:#061f30;color:#d7e4e9;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.gold{color:#e6c88e}
-@media(max-width:760px){nav .links{display:none}.cards,.features{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{min-height:520px}form{grid-template-columns:1fr}textarea,.full{grid-column:auto}section{padding:55px 0}}
+@media(max-width:760px){
+nav .links{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+}
+.cards,.features{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr}
+.hero{min-height:520px}
+form{grid-template-columns:1fr}
+textarea,.full{grid-column:auto}
+section{padding:55px 0}
+}
 /* RESPONSIVE MOBILE LIMA PANDAWA TRIP */
 @media screen and (max-width: 768px) {
   .wrap {
