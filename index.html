@@ -9,6 +9,9 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
 a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
 header{position:sticky;top:0;background:#092b40f2;color:#fff;z-index:5;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff22}
+header {
+  box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+}
 nav {
   min-height: 72px;
   height: auto;
@@ -19,11 +22,22 @@ nav {
   gap: 12px;
   padding: 12px 0;
 }.brand{font-weight:800;letter-spacing:1.5px}.brand small{display:block;color:#e2c58c;font-size:10px;letter-spacing:2px}nav .links{display:flex;gap:22px;font-size:14px;color:#e6eff3}
+nav .links a {
+  transition: color 0.3s ease;
+}
+
+nav .links a:hover {
+  color: var(--gold);
+}
 .btn{display:inline-block;padding:12px 19px;border-radius:999px;background:var(--gold);color:#102e40;font-weight:700;border:0;cursor:pointer}.btn.outline{background:transparent;border:1px solid #ffffff88;color:#fff}
 .btn {
   transition: all 0.3s ease;
 }
-
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  filter: brightness(1.08);
+}
 .btn:hover {
   background: #f5d99f;
   transform: translateY(-3px);
@@ -36,19 +50,6 @@ nav {
 }
 
 .hero {
-  color: white;
-  background:
-    linear-gradient(90deg, #06283bf2, #073c5080),
-    url('images/snorkeling-pulau-pramuka.webp') center/cover;
-  min-height: 650px;
-  display: flex;
-  align-items: center;
-}
-
-.btn.outline:hover {
-  background: #ffffff20;
-  border-color: #e6c88e;
-}
   color: white;
   background:
     linear-gradient(90deg, #06283bf2, #073c5080),
@@ -172,24 +173,1005 @@ section{padding:55px 0}
     text-align: center;
     box-sizing: border-box;
   }
-}</style>
+}
+/* DETAIL PAKET WISATA LIMA PANDAWA */
+
+.package-detail {
+  margin: 15px 0;
+  padding: 14px 16px;
+  background: #f4f8fa;
+  border: 1px solid #dce7ec;
+  border-radius: 12px;
+}
+
+.package-detail summary {
+  color: #092b40;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 5px 0;
+}
+
+.package-detail summary:hover {
+  color: #bd914b;
+}
+
+.package-detail h4 {
+  color: #092b40;
+  margin: 18px 0 10px;
+}
+
+.package-detail ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.package-detail li {
+  margin-bottom: 5px;
+}
+
+ .package-detail p {
+  line-height: 1.7;
+}
+.price-box {
+  margin: 18px 0;
+  padding: 16px;
+  background: #fffaf1;
+  border: 1px solid #ead9b8;
+  border-radius: 12px;
+}
+.price-box h4 {
+  margin-top: 0;
+  color: var(--navy);
+}
+.price-box ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+/* =================================
+   MODERN REDESIGN - LIMA PANDAWA
+================================= */
+
+:root {
+  --navy: #073047;
+  --blue: #087e9b;
+  --teal: #13a6aa;
+  --gold: #e7b85c;
+  --ink: #183849;
+  --muted: #718391;
+  --paper: #f5fafc;
+  --white: #ffffff;
+}
+
+/* BODY */
+body {
+  background: #f5fafc;
+  color: var(--ink);
+  font-family: "Arial", sans-serif;
+}
+
+/* HEADER */
+header {
+  background: rgba(255,255,255,0.97);
+  color: var(--navy);
+  box-shadow: 0 4px 22px rgba(0,40,60,0.08);
+  border-bottom: 1px solid #e7eff3;
+}
+
+.brand {
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.brand small {
+  color: var(--teal);
+}
+
+nav .links {
+  gap: 25px;
+}
+
+nav .links a {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+nav .links a:hover {
+  color: var(--teal);
+}
+
+/* BUTTON */
+.btn {
+  background: linear-gradient(135deg,#0b91aa,#08718e);
+  color: white;
+  border-radius: 10px;
+  padding: 13px 22px;
+  box-shadow: 0 5px 15px #087e9b25;
+}
+
+.btn:hover {
+  background: #075c78;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  min-height: 650px;
+  background:
+    linear-gradient(90deg,
+      rgba(3,35,53,0.88),
+      rgba(3,65,82,0.38)),
+    url('images/snorkeling-pulau-pramuka.webp')
+    center/cover no-repeat;
+}
+
+.hero h1 {
+  font-size: clamp(38px,5.5vw,66px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* SECTION */
+section {
+  padding: 85px 0;
+}
+
+.section-head h2 {
+  color: var(--navy);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.eyebrow {
+  color: var(--teal);
+}
+
+/* PACKAGE CARDS */
+.cards {
+  gap: 25px;
+}
+
+.card {
+  border: 1px solid #e5edf1;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(5,45,65,0.06);
+  transition: transform .3s, box-shadow .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(5,45,65,0.12);
+}
+
+.card img {
+  height: 240px;
+  object-fit: cover;
+}
+
+.card .body {
+  padding: 24px;
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 22px;
+}
+
+/* PRICE BOX */
+.price-box {
+  background: #f0f9fa;
+  border: 1px solid #d9eeee;
+  border-radius: 14px;
+}
+
+/* PACKAGE DETAILS */
+.package-detail {
+  background: #f8fbfc;
+  border: 1px solid #e1ebef;
+  border-radius: 12px;
+}
+
+/* FEATURES */
+.band {
+  background: linear-gradient(135deg,#073047,#087e9b);
+}
+
+.step {
+  border-radius: 16px;
+}
+
+/* BOOKING FORM */
+form {
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 35px rgba(5,45,65,0.07);
+}
+
+input, select, textarea {
+  border: 1px solid #dce7ec;
+  border-radius: 10px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #13a6aa55;
+  border-color: var(--teal);
+}
+
+/* FOOTER */
+footer {
+  background: #062638;
+}
+
+/* MOBILE */
+@media(max-width:760px) {
+  nav {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav .links {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    min-height: 520px;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .card img {
+    height: 220px;
+  }
+
+  section {
+    padding: 55px 0;
+  }
+}
+
+@media(max-width:480px) {
+  .brand {
+    font-size: 17px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .card .body {
+    padding: 19px;
+  }
+
+  form {
+    padding: 20px;
+  }
+}
+/* GALERI FOTO MODERN */
+#galeri .cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+#galeri .card {
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+#galeri .card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+#galeri .card:hover img {
+  transform: scale(1.04);
+}
+
+#galeri .card .body {
+  padding: 22px;
+}
+
+@media (max-width: 600px) {
+  #galeri .cards {
+    grid-template-columns: 1fr;
+  }
+
+  #galeri .card img {
+    height: 230px;
+  }
+}
+/* TAMPILAN KARTU PAKET WISATA */
+#paket .card {
+  border: 1px solid #dcebef;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(7, 48, 71, 0.09);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#paket .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(7, 48, 71, 0.14);
+}
+
+#paket .card > img {
+  height: 280px;
+  object-fit: cover;
+}
+
+#paket .card .body {
+  padding: 25px;
+}
+
+#paket .card h3 {
+  font-size: 25px;
+  margin: 8px 0 12px;
+}
+
+#paket .price-box {
+  background: #f0fbfc;
+  border: 1px solid #ccebed;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+#paket .price-box h4 {
+  color: #087e9b;
+}
+
+#paket .package-detail {
+  background: #fff;
+  border: 1px solid #dcebef;
+  border-radius: 14px;
+  padding: 17px 20px;
+  margin-top: 16px;
+}
+
+#paket .package-detail summary {
+  color: #087e9b;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  #paket .card > img {
+    height: 220px;
+  }
+
+  #paket .card .body {
+    padding: 18px;
+  }
+
+  #paket .card h3 {
+    font-size: 22px;
+  }
+}
+/* KARTU PAKET WISATA MODERN */
+#paket .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+#paket .card {
+  background: #ffffff;
+  border: 1px solid #e5eef2;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(7, 48, 71, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#paket .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(7, 48, 71, 0.14);
+}
+
+#paket .card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+#paket .price-box {
+  background: #f0fbfc;
+  border: 1px solid #d8f0f1;
+  border-radius: 15px;
+  padding: 18px;
+  margin-top: 18px;
+}
+
+#paket .price-box h4 {
+  color: #087e9b;
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  #paket .cards {
+    grid-template-columns: 1fr;
+  }
+
+  #paket .card img {
+    height: 210px;
+  }
+}
+/* TOMBOL BOOKING MODERN */
+.btn {
+  border-radius: 12px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+  box-shadow: 0 5px 14px rgba(8, 126, 155, 0.15);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px rgba(8, 126, 155, 0.25);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+header .btn {
+  border-radius: 30px;
+  padding: 12px 22px;
+}
+
+#booking .btn {
+  min-height: 48px;
+  border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  header .btn {
+    padding: 10px 16px;
+  }
+}
+/* TESTIMONI PELANGGAN MODERN */
+#testimoni {
+  background: #f0f9fb;
+  padding: 75px 0;
+}
+
+#testimoni .cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+#testimoni .testimonial-card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 20px;
+  border: 1px solid #e0edf1;
+  box-shadow: 0 8px 25px rgba(7, 48, 71, 0.07);
+}
+#testimoni .testimonial-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#testimoni .testimonial-card {
+  animation: testimonialFade 0.8s ease both;
+}
+
+@keyframes testimonialFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#testimoni .testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 35px rgba(7, 48, 71, 0.13);
+}
+.testimonial-stars {
+  color: #e7b85c;
+  letter-spacing: 4px;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.testimonial-card p {
+  color: #526875;
+  line-height: 1.8;
+}
+
+.testimonial-person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #e8eff2;
+}
+
+.testimonial-avatar {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #087e9b;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.testimonial-person small {
+  display: block;
+  color: #71838d;
+  margin-top: 4px;
+}
+
+@media (max-width: 760px) {
+  #testimoni .cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* ANIMASI TESTIMONI */
+@keyframes testimonialFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#testimoni .testimonial-card {
+  animation: testimonialFade 0.8s ease both;
+}
+/* FOOTER MODERN LIMA PANDAWA */
+footer {
+  background: linear-gradient(135deg, #073047, #07566b);
+  color: #ffffff;
+  padding: 50px 0 25px;
+  margin-top: 40px;
+}
+
+footer .foot {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+footer b {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+footer .gold {
+  color: #e7b85c;
+  font-size: 20px;
+}
+
+footer a {
+  color: #d9edf2;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #e7b85c;
+}
+
+footer small {
+  display: inline-block;
+  color: #b9d0d8;
+  line-height: 1.8;
+  margin-top: 8px;
+}
+
+footer .foot > div:last-child {
+  grid-column: 1 / -1;
+  border-top: 1px solid rgba(255,255,255,0.18);
+  padding-top: 20px;
+  margin-top: 15px;
+}
+
+@media (max-width: 760px) {
+  footer .foot {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  footer .foot {
+    grid-template-columns: 1fr;
+  }
+}
+/* FLOATING WHATSAPP BUTTON */
+.floating-wa {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 22px;
+  background: #16a34a;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 50px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.floating-wa:hover {
+  background: #128c40;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+@keyframes waPulse {
+  0% {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  }
+  50% {
+    box-shadow: 0 8px 30px rgba(22, 163, 74, 0.45);
+  }
+  100% {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.floating-wa {
+  animation: waPulse 2s infinite;
+}
+@media (max-width: 480px) {
+  .floating-wa {
+    right: 15px;
+    bottom: 15px;
+    padding: 12px 17px;
+    font-size: 13px;
+  }
+}
+/* NAVIGASI MODERN LIMA PANDAWA */
+nav .brand {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav .brand:hover {
+  color: var(--gold);
+}
+
+nav .links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 13px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+nav .links a:hover {
+  color: var(--gold);
+  background: rgba(255, 255, 255, 0.10);
+  transform: translateY(-2px);
+}
+/* MENU HAMBURGER RESPONSIVE */
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+@media (max-width: 760px) {
+  nav {
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav .links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+    padding: 15px;
+    background: #073047;
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+    z-index: 1000;
+  }
+
+  nav .links.active {
+    display: flex;
+  }
+
+  nav .links a {
+    padding: 12px 15px;
+  }
+}
+</style>
 </head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="#">LIMA PANDAWA TRIP<small>EXPLORE • DISCOVER • EXPERIENCE</small></a><div class="links"><a href="#paket">Paket Wisata</a><a href="#galeri">Galeri</a><a href="#tentang">Tentang</a><a href="#booking">Booking</a></div><a class="btn" href="https://wa.me/6285719178508" target="_blank" rel="noopener">Hubungi Kami</a>
+<header><div class="wrap"><nav><a class="brand" href="#">LIMA PANDAWA TRIP<small>EXPLORE • DISCOVER • EXPERIENCE</small></a><button class="menu-toggle" id="menuToggle"
+  type="button" aria-label="Buka menu" aria-expanded="false">
+  ☰
+</button>
+
+<div class="links" id="navLinks">
+  <a href="#paket">Paket Wisata</a>
+  <a href="#galeri">Galeri</a>
+  <a href="#tentang">Tentang</a>
+  <a href="#booking">Booking</a>
+</div>">Booking</a></div><a class="btn" href="https://wa.me/6285719178508" target="_blank" rel="noopener">Hubungi Kami</a>
 </nav>
 </div>
 </header>
 
 <main>
-<div class="hero"><div class="wrap"><div class="content"><div class="eyebrow">Pulau Pramuka • Kepulauan Seribu</div><h1>Temukan Cerita Indah di Kepulauan Seribu</h1><p>Rencanakan perjalanan bahari, island hopping, snorkeling, dan liburan bersama keluarga atau komunitas dengan koordinasi tim Lima Pandawa Trip.</p><a class="btn" href="#booking">Rencanakan Perjalanan</a> <a class="btn outline" href="#paket">Jelajahi Paket</a></div></div></div>
-<section id="tentang"><div class="wrap"><div class="section-head"><div class="eyebrow">Tentang Lima Pandawa Trip</div><h2>Perjalanan nyaman, pengalaman berkesan.</h2><p>Berbasis operasional di Pulau Pramuka, kami membantu merencanakan perjalanan wisata Kepulauan Seribu melalui koordinasi tim dan mitra lokal. Ketersediaan layanan dikonfirmasi sebelum pemesanan dinyatakan final.</p></div><div class="features"><div class="feature"><b>Rencana yang jelas</b><p>Informasi paket, itinerary, fasilitas, dan ketentuan disampaikan sebelum pembayaran.</p></div><div class="feature"><b>Koordinasi lokal</b><p>Berkoordinasi dengan penyedia transportasi, penginapan, konsumsi, dan aktivitas.</p></div><div class="feature"><b>Keselamatan utama</b><p>Pelaksanaan aktivitas mengikuti kondisi cuaca, arahan operator, dan prosedur keselamatan.</p></div></div></div></section>
-<section id="paket"><div class="wrap"><div class="section-head"><div class="eyebrow">Pilihan perjalanan</div><h2>Temukan paket yang sesuai</h2><p>Pilih inspirasi perjalanan. Rincian harga dan fasilitas akan disesuaikan dengan tanggal, jumlah peserta, titik keberangkatan, serta konfirmasi mitra.</p></div><div class="cards">
-<article class="card"><img src="images/snorkeling-pulau-pramuka.webp" alt="Dokumentasi snorkeling dengan ikan dan terumbu karang"><div class="body"><div class="tag">Bahari & edukasi</div><h3>Pramuka Adventure</h3>
-<p class="muted">Nikmati keindahan Pulau Pramuka dengan pengalaman wisata bahari yang berkesan.</p>
-<p class="muted">✓ Snorkeling</p>
-<p class="muted">✓ Island hopping</p>
-<p class="muted">✓ Aktivitas wisata bahari</p>
-<p class="muted">✓ Koordinasi perjalanan</p><a class="btn" href="#booking" onclick="pick('Pramuka Adventure')">Tanya Paket</a></div></article>
+<div class="hero"><div class="wrap"><div class="content"><div class="eyebrow">Pulau Pramuka • Kepulauan Seribu</div><h1>Jelajahi Pesona Kepulauan Seribu Bersama Lima Pandawa Trip</h1>
+
+<p>
+Nikmati pengalaman liburan tak terlupakan melalui wisata bahari,
+snorkeling, island hopping, dan petualangan pulau-pulau eksotis
+Kepulauan Seribu bersama tim profesional Lima Pandawa Trip.
+</p>
+</div></div></div>
+
+<section id="paket">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Pilihan perjalanan</div>
+      <h2>Temukan paket yang sesuai</h2>
+      <p>Pilih paket wisata Pulau Pramuka. Detail perjalanan dapat disesuaikan dengan jadwal kapal dan kondisi di lapangan.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img src="images/snorkeling-pulau-pramuka.webp" alt="Snorkeling di Pulau Pramuka">
+        <div class="body">
+          <div class="tag">Wisata Bahari</div>
+          <h3>Pramuka Adventure</h3>
+          <p class="muted">Nikmati keindahan Pulau Pramuka dengan pengalaman wisata bahari yang berkesan.</p>
+          <p class="muted">✓ Snorkeling</p>
+          <p class="muted">✓ Island hopping</p>
+          <p class="muted">✓ Aktivitas wisata bahari</p>
+          <p class="muted">✓ Koordinasi perjalanan</p>
+
+          <div class="price-box">
+            <h4>Harga Paket Standar Pulau Pramuka 2D1N</h4>
+            <p class="muted">Berlaku setiap hari | Via Kali Adem / Muara Angke</p>
+            <ul class="muted">
+              <li>2 peserta: Rp1.335.000/orang</li>
+              <li>3 peserta: Rp1.105.000/orang</li>
+              <li>4 peserta: Rp905.000/orang</li>
+              <li>5 peserta: Rp895.000/orang</li>
+              <li>6 peserta: Rp695.000/orang</li>
+              <li>7 peserta: Rp675.000/orang</li>
+              <li>8 peserta: Rp655.000/orang</li>
+              <li>9 peserta: Rp635.000/orang</li>
+              <li>10–14 peserta: Rp595.000/orang</li>
+              <li>15–19 peserta: Rp585.000/orang</li>
+              <li>20–100 peserta: Rp575.000/orang</li>
+            </ul>
+            <p class="muted"><b>Catatan:</b> Belum termasuk banana boat.</p>
+          </div>
+
+<details class="package-detail">
+  <summary>Lihat Detail Paket</summary>
+
+  <h4>Fasilitas Paket</h4>
+  <ul class="muted">
+    <li>Kapal pulang pergi Kali Adem–Pulau Pramuka</li>
+    <li>Penginapan homestay AC</li>
+    <li>Makan 3 kali</li>
+    <li>Kapal dan perlengkapan snorkeling</li>
+  </ul>
+
+<h4>Itinerary Perjalanan 2 Hari 1 Malam</h4>
+
+<h4>HARI PERTAMA</h4>
+<ul class="muted">
+  <li>06.00–06.30 WIB: Berkumpul di Pelabuhan Kali Adem Muara Angke</li>
+  <li>08.00 WIB: Kapal berangkat menuju Pulau Pramuka</li>
+  <li>10.30 WIB: Tiba di Pulau Pramuka, menuju homestay untuk check-in bersama tour guide dan menikmati welcome drink</li>
+  <li>11.00–12.00 WIB: Makan siang</li>
+  <li>12.00–13.00 WIB: Istirahat</li>
+  <li>13.00–16.00 WIB: Snorkeling di perairan Pulau Air, Kaloran Pulau Air, Gusung Petrik, dan barat Pulau Air</li>
+  <li>16.00–17.00 WIB: Kembali ke Pulau Pramuka dan hunting sunset</li>
+  <li>17.00–18.00 WIB: Kembali ke homestay</li>
+  <li>18.00–19.00 WIB: Makan malam</li>
+  <li>19.00–21.00 WIB: Istirahat sambil menunggu BBQ</li>
+  <li>21.00 WIB: BBQ sampai selesai</li>
+</ul>
+
+<h4>HARI KEDUA</h4>
+<ul class="muted">
+  <li>05.30–07.30 WIB: Hunting sunrise di Pantai Sunrise</li>
+  <li>07.30–08.30 WIB: Sarapan pagi</li>
+  <li>08.30–10.00 WIB: Wisata ke Taman Nasional atau penangkaran penyu, dilanjutkan jalan-jalan di sekitar Pulau Pramuka</li>
+  <li>10.00–11.00 WIB: Persiapan packing</li>
+  <li>11.00–12.00 WIB: Berkumpul di pelabuhan Pulau Pramuka</li>
+  <li>12.00 WIB: Kapal berangkat menuju Jakarta (khusus hari Minggu)</li>
+</ul>
+
+<h4>Informasi Jadwal Kapal Pulang</h4>
+<ul class="muted">
+  <li>Minggu: Kapal pulang pukul 12.00 WIB</li>
+  <li>Senin–Sabtu: Kapal pulang pukul 07.00–08.00 WIB</li>
+</ul>
+
+<p class="muted">
+  Catatan: Perubahan jadwal dan kegiatan dapat terjadi menyesuaikan kondisi di lapangan.
+</p>
+</details>
+
+<details class="package-detail">
+  <summary>Lihat Fasilitas Paket 3D2N</summary>
+
+  <ul class="muted">
+    <li>Transportasi kapal pulang pergi Kali Adem–Pulau Pramuka</li>
+    <li>Penginapan atau homestay AC</li>
+    <li>Makan 6 kali</li>
+    <li>Alat snorkeling lengkap</li>
+    <li>Kapal snorkeling menuju spot perairan</li>
+    <li>Pendamping snorkeling (guide laut)</li>
+    <li>Pemandu wisata (tour guide)</li>
+    <li>Barbeque</li>
+    <li>Welcome drink</li>
+    <li>Kamera underwater</li>
+    <li>Wisata penangkaran penyu</li>
+    <li>Jalan-jalan ke Pantai Sunrise</li>
+  </ul>
+
+  <h4>Biaya di Luar Paket</h4>
+  <ul class="muted">
+    <li>Tip guide</li>
+    <li>Tiket penangkaran penyu:
+      WNI Rp15.000/orang, WNA Rp150.000/orang
+    </li>
+    <li>Peron pelabuhan Rp2.000/orang</li>
+  </ul>
+
+  <p class="muted">
+    Paket Standar belum termasuk banana boat.
+  </p>
+</details>
+
+<details class="package-detail">
+  <summary>Lihat Itinerary Perjalanan 3D2N</summary>
+
+  <h4>HARI PERTAMA</h4>
+  <ul class="muted">
+    <li>06.00–06.30 WIB: Berkumpul di Pelabuhan Kali Adem Muara Angke</li>
+    <li>08.00 WIB: Kapal berangkat menuju Pulau Pramuka</li>
+    <li>10.30 WIB: Tiba di pelabuhan, menuju homestay untuk check-in bersama tour guide dan menikmati welcome drink</li>
+    <li>11.00–12.00 WIB: Makan siang</li>
+    <li>12.00–13.00 WIB: Istirahat</li>
+    <li>13.00–16.00 WIB: Wisata ke Taman Nasional atau penangkaran penyu</li>
+    <li>16.00–17.00 WIB: Jalan-jalan di Pulau Pramuka dan hunting sunset</li>
+    <li>17.00–18.00 WIB: Kembali ke homestay</li>
+    <li>18.00–19.00 WIB: Makan malam</li>
+    <li>19.00–21.00 WIB: Istirahat</li>
+    <li>21.00 WIB: Acara bebas</li>
+  </ul>
+
+  <h4>HARI KEDUA</h4>
+  <ul class="muted">
+    <li>05.30–07.30 WIB: Hunting sunrise di Pantai Sunrise</li>
+    <li>07.30–08.30 WIB: Sarapan pagi</li>
+    <li>08.30–12.00 WIB: Snorkeling di perairan Pulau Air, Kaloran Pulau Air, Gusung Petrik, dan barat Pulau Air</li>
+    <li>12.00–13.00 WIB: Kembali ke Pulau Pramuka</li>
+    <li>13.00–14.00 WIB: Makan siang</li>
+    <li>14.00–17.00 WIB: Istirahat</li>
+    <li>17.00–18.00 WIB: Hunting sunset</li>
+    <li>18.00–19.00 WIB: Makan malam</li>
+    <li>19.00–21.00 WIB: Istirahat sambil menunggu barbeque</li>
+    <li>21.00 WIB: Barbeque time sampai selesai</li>
+  </ul>
+
+  <h4>HARI KETIGA</h4>
+  <ul class="muted">
+    <li>06.00–06.30 WIB: Sarapan pagi</li>
+    <li>06.30–07.30 WIB: Persiapan packing</li>
+    <li>07.30–08.00 WIB: Berkumpul di Pelabuhan Pulau Pramuka</li>
+    <li>08.00 WIB: Kapal berangkat menuju Jakarta</li>
+  </ul>
+
+  <h4>Informasi Jadwal Kapal Pulang</h4>
+  <ul class="muted">
+    <li>Minggu: Kapal pulang pukul 12.00 WIB</li>
+    <li>Senin–Sabtu: Kapal pulang pukul 07.00–08.00 WIB</li>
+  </ul>
+
+  <p class="muted">
+    Catatan: Perubahan jadwal dan kegiatan dapat terjadi
+    menyesuaikan kondisi di lapangan.
+  </p>
+</details>
+
+<details class="package-detail">
+  <summary>Lihat Fasilitas Paket One Day Trip</summary>
+
+  <ul class="muted">
+    <li>Transportasi speedboat PP Sunda Kelapa–Pulau Pramuka</li>
+    <li>Welcome drink</li>
+    <li>Makan 1 kali</li>
+    <li>Snack 1 kali</li>
+    <li>Alat snorkeling lengkap</li>
+    <li>Kapal snorkeling menuju spot perairan</li>
+    <li>Pendamping snorkeling (guide laut)</li>
+    <li>Pemandu wisata (tour guide)</li>
+    <li>Kamera underwater</li>
+    <li>Air mineral</li>
+  </ul>
+
+  <h4>Biaya di Luar Paket</h4>
+  <ul class="muted">
+    <li>Tip guide</li>
+    <li>Peron/retribusi pelabuhan Rp2.000/orang</li>
+  </ul>
+</details>
+
+<details class="package-detail">
+  <summary>Lihat Itinerary One Day Trip</summary>
+
+  <h4>PERJALANAN</h4>
+  <ul class="muted">
+    <li>07.00 WIB: Berkumpul di Dermaga Sunda Kelapa</li>
+    <li>08.00 WIB: Kapal berangkat menuju Pulau Pramuka</li>
+    <li>09.30–10.00 WIB: Tiba di Pulau Pramuka, menikmati welcome drink dan persiapan kegiatan</li>
+    <li>10.30 WIB: Makan siang</li>
+    <li>11.00 WIB: Persiapan snorkeling</li>
+    <li>11.30–13.30 WIB: Snorkeling di perairan Pulau Pramuka</li>
+    <li>13.30–14.00 WIB: Kembali ke Pulau Pramuka</li>
+    <li>14.00–14.30 WIB: Bilas dan bersih-bersih</li>
+    <li>14.30 WIB: Berkumpul di pelabuhan Pulau Pramuka sambil menikmati snack</li>
+    <li>15.00 WIB: Kapal berangkat menuju Jakarta</li>
+  </ul>
+
+  <p class="muted">
+    Catatan: Perubahan jadwal dapat terjadi sesuai kondisi di lapangan.
+  </p>
+
+  <p class="muted">
+    Speedboat yang digunakan adalah Speedboat Reguler.
+    Kapal kemungkinan mengantar atau menjemput tamu di beberapa
+    pulau lain sebelum tiba di Pulau Pramuka maupun saat perjalanan pulang.
+  </p>
+</details>
+
+<a class="btn" href="#booking" onclick="pick('Pramuka Adventure')">Tanya Paket</a>
+        </div>
+</article>
 <article class="card">
 <img src="images/poto pulau tidung.jpg" alt="Wisata Pulau Tidung">
 <div class="body">
@@ -200,27 +1182,27 @@ section{padding:55px 0}
 <p class="muted">✓ Menikmati pantai</p>
 <p class="muted">✓ Aktivitas wisata laut</p>
 <p class="muted">✓ Koordinasi perjalanan</p>
-<a class="btn" href="#booking" onclick="pick('Pulau Tidung')">Tanya Paket</a>
+<a class="btn" href="#booking" onclick="pick('Tidung Holiday')"">Tanya Paket</a>
 </div>
 </article>
 
 <article class="card">
 <img src="images/pulau harapan.jpg" alt="Wisata Pulau Harapan">
 <div class="body">
-<div class="tag">Island Escape</div>
+<div class="tag">Island Escape</div><h3>Pulau Harapan</h3>
 <p class="muted">Nikmati petualangan menjelajahi pulau-pulau eksotis di Kepulauan Seribu.</p>
 <p class="muted">✓ Island hopping</p>
 <p class="muted">✓ Snorkeling</p>
 <p class="muted">✓ Menikmati keindahan laut</p>
 <p class="muted">✓ Koordinasi perjalanan</p>
-<a class="btn" href="#booking" onclick="pick('Pulau Harapan')">Tanya Paket</a>
+<a class="btn" href="#booking" onclick="pick('Harapan Explorer')">Tanya Paket</a>
 </div>
 </article>
 
 <article class="card">
 <img src="images/poto pulau pari.webp" alt="Wisata Pulau Pari">
 <div class="body">
-<div class="tag">Beach Holiday</div>
+<div class="tag">Beach Holiday</div><h3>Pulau Pari</h3>
 <p class="muted">Rasakan liburan menyenangkan di Pulau Pari dengan pesona pantai dan laut yang jernih.</p>
 <p class="muted">✓ Wisata pantai</p>
 <p class="muted">✓ Menikmati keindahan pulau</p>
@@ -243,6 +1225,66 @@ section{padding:55px 0}
 
 <section id="galeri"><div class="wrap"><div class="section-head"><div class="eyebrow">Dokumentasi asli</div><h2>Keseruan perjalanan bersama Lima Pandawa Trip</h2><p>Foto dokumentasi yang dikirim untuk website Lima Pandawa Trip.</p></div><div class="cards"><article class="card"><img src="images/snorkeling-pulau-pramuka.webp" alt="Snorkeling bersama ikan di bawah laut"><div class="body"><div class="tag">Dokumentasi snorkeling</div><h3>Jelajah bawah laut</h3><p class="muted">Pengalaman snorkeling dan menikmati kehidupan bawah laut.</p></div></article><article class="card"><img src="images/rombongan-di-perahu.webp" alt="Rombongan wisatawan di perahu"><div class="body"><div class="tag">Dokumentasi perjalanan</div><h3>Trip bersama rombongan</h3><p class="muted">Momen perjalanan wisata bersama teman dan keluarga.</p></div></article></div></div></section>
 <section class="band"><div class="wrap"><div class="section-head"><div class="eyebrow">Cara pemesanan</div><h2>Booking dalam beberapa langkah</h2><p>Permintaan melalui website akan diteruskan ke WhatsApp admin untuk pengecekan jadwal, harga, dan ketersediaan mitra.</p></div><div class="steps"><div class="step"><div class="num">01</div><b>Pilih paket</b><p class="muted">Tentukan destinasi dan durasi.</p></div><div class="step"><div class="num">02</div><b>Kirim kebutuhan</b><p class="muted">Isi tanggal dan jumlah peserta.</p></div><div class="step"><div class="num">03</div><b>Konfirmasi admin</b><p class="muted">Admin cek vendor dan kirim penawaran.</p></div><div class="step"><div class="num">04</div><b>Booking dikonfirmasi</b><p class="muted">Ikuti instruksi pembayaran dan terima detail perjalanan.</p></div></div></div></section>
+<!-- TESTIMONI PELANGGAN -->
+<section id="testimoni">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Cerita perjalanan</div>
+      <h2>Pengalaman Bersama Lima Pandawa Trip</h2>
+      <p class="muted">
+        Setiap perjalanan memiliki cerita dan kenangan tersendiri.
+        Kami senang bisa menjadi bagian dari perjalanan Anda.
+      </p>
+    </div>
+
+    <div class="cards">
+      <article class="card testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>
+          "Tempat untuk berbagi pengalaman seru selama
+          berwisata bersama Lima Pandawa Trip."
+        </p>
+        <div class="testimonial-person">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <b>Nama Pelanggan</b>
+            <small>Wisata Pulau Pramuka</small>
+          </div>
+        </div>
+      </article>
+
+      <article class="card testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>
+          "Ceritakan pengalaman pelayanan, penginapan,
+          dan aktivitas wisata selama perjalanan."
+        </p>
+        <div class="testimonial-person">
+          <div class="testimonial-avatar">B</div>
+          <div>
+            <b>Nama Pelanggan</b>
+            <small>Wisata Pulau Tidung</small>
+          </div>
+        </div>
+      </article>
+
+      <article class="card testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>
+          "Bagikan momen paling berkesan selama menikmati
+          keindahan Kepulauan Seribu."
+        </p>
+        <div class="testimonial-person">
+          <div class="testimonial-avatar">C</div>
+          <div>
+            <b>Nama Pelanggan</b>
+            <small>Wisata Kepulauan Seribu</small>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 <section id="booking">
   <div class="wrap">
     <div class="section-head">
@@ -288,6 +1330,28 @@ section{padding:55px 0}
   </div>
 </footer>
 <script>
+// FUNGSI MENU HAMBURGER
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', function() {
+  const isOpen = navLinks.classList.toggle('active');
+  menuToggle.setAttribute('aria-expanded', isOpen);
+  menuToggle.setAttribute(
+    'aria-label',
+    isOpen ? 'Tutup menu' : 'Buka menu'
+  );
+  menuToggle.textContent = isOpen ? '✕' : '☰';
+});
+
+navLinks.querySelectorAll('a').forEach(function(link) {
+  link.addEventListener('click', function() {
+    navLinks.classList.remove('active');
+    menuToggle.textContent = '☰';
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Buka menu');
+  });
+});
 function pick(value){document.getElementById('package').value=value;}
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('bookingForm').addEventListener('submit',function(e){
@@ -297,4 +1361,14 @@ document.getElementById('bookingForm').addEventListener('submit',function(e){
  window.open('https://wa.me/6285719178508?text='+msg,'_blank');
 });
 </script>
+<!-- TOMBOL WHATSAPP MELAYANG -->
+<a href="https://wa.me/6285719178508?text=Halo%20Lima%20Pandawa%20Trip,%20saya%20ingin%20bertanya%20tentang%20paket%20wisata."
+   class="floating-wa"
+   target="_blank"
+   rel="noopener">
+  💬 <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .15 5.34.15 11.9c0 2.1.55 4.16 1.6 5.97L0 24l6.3-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.44-8.44ZM12.06 21.8a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98.99-3.65-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.48 4.46-9.94 9.95-9.94 2.66 0 5.16 1.04 7.04 2.92a9.88 9.88 0 0 1 2.91 7.04c0 5.48-4.46 9.94-9.94 9.94Zm5.46-7.45c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.08 4.5.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/>
+</svg>
+Chat WhatsApp
+</a>
 </body></html>
