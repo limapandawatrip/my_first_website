@@ -911,9 +911,29 @@ nav .links a:hover {
     z-index: 1000;
   }
 
-  nav .links.active {
-    display: flex;
+ nav .links.active {
+  display: flex;
+  visibility: visible;
+  opacity: 1;
+}
+
+  nav .links a {
+    padding: 12px 15px;
   }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">
+    LIMA PANDAWA TRIP
+    <small>EXPLORE • DISCOVER • EXPERIENCE</small>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle"
+    type="button" aria-label="Buka menu" aria-expanded="false">
+    ☰
+  </button>
 
   nav .links a {
     padding: 12px 15px;
