@@ -176,7 +176,103 @@ section{padding:76px 0}.section-head{max-width:680px;margin-bottom:30px}.section
   #galeri .cards {
     grid-template-columns: 1fr;
   }
+/* TENTANG KAMI - TRIP ASLI LOKAL */
+.about-section {
+  padding: 85px 0;
+  background: #f3f8fa;
+}
 
+.about-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-text .eyebrow {
+  color: #0b91aa;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.about-text h2 {
+  color: #073047;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 15px 0 20px;
+}
+
+.about-text p {
+  color: #5d6d78;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.about-text .btn {
+  margin-top: 12px;
+}
+
+.about-features {
+  display: grid;
+  gap: 15px;
+}
+
+.about-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e3edf1;
+  border-radius: 16px;
+  box-shadow: 0 7px 22px rgba(9, 43, 64, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.about-feature:hover {
+  transform: translateY(-4px);
+}
+
+.about-feature span {
+  color: #0b91aa;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.about-feature h3 {
+  color: #073047;
+  font-size: 17px;
+  margin: 0 0 6px;
+}
+
+.about-feature p {
+  color: #71808a;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .about-section {
+    padding: 60px 0;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 32px;
+  }
+
+  .about-feature {
+    padding: 18px;
+  }
+}
   #galeri .card img {
     height: 250px;
   }
