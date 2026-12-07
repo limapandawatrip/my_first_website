@@ -1293,7 +1293,50 @@ nav .links a:hover {
   #galeri .card img {
     height: 250px;
   }
-}  
+}
+/* SENTUHAN MODERN TENTANG KAMI */
+.about-section {
+  background: linear-gradient(180deg, #f3f8fa, #ffffff);
+}
+
+.about-content {
+  gap: 60px;
+}
+
+.about-quote {
+  box-shadow: 0 8px 25px rgba(7, 48, 71, 0.06);
+  border-left-width: 5px;
+}
+
+.about-feature {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.about-feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(7, 48, 71, 0.10);
+  border-color: #cce5eb;
+}
+
+.about-feature span {
+  min-width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e6f5f7;
+  border-radius: 12px;
+  font-size: 18px;
+}
+@media (max-width: 760px) {
+  .about-content {
+    gap: 30px;
+  }
+
+  .about-quote {
+    padding: 17px;
+  }
+}
 </style>
 </head>
 <body>
