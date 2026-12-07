@@ -1896,7 +1896,27 @@ document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('bookingForm').addEventListener('submit',function(e){
  e.preventDefault();
  const v=id=>document.getElementById(id).value.trim();
- const msg=`Halo Lima Pandawa Trip, saya ingin konsultasi pemesanan.%0A%0ANama: ${encodeURIComponent(v('name'))}%0AWhatsApp: ${encodeURIComponent(v('phone'))}%0ADestinasi: ${encodeURIComponent(v('destination'))}%0APaket: ${encodeURIComponent(v('package'))}%0ATanggal: ${encodeURIComponent(v('date'))}%0AJumlah peserta: ${encodeURIComponent(v('people'))}%0ACatatan: ${encodeURIComponent(v('notes'))}%0A%0AMohon informasi harga dan ketersediaan. Terima kasih.`;
+ const msg = `Halo Lima Pandawa Trip,
+
+Saya ingin konsultasi pemesanan wisata.
+
+DATA PEMESAN
+Nama: ${v('name')}
+Nomor WhatsApp: ${v('phone')}
+
+DETAIL PERJALANAN
+Destinasi: ${v('destination')}
+Paket: ${v('package')}
+Tanggal: ${v('date')}
+Jumlah peserta: ${v('people')} orang
+
+CATATAN TAMBAHAN
+${v('notes') || 'Tidak ada catatan'}
+
+Mohon informasi harga dan ketersediaan paket.
+
+Terima kasih.
+`;
  window.open('https://wa.me/6285719178508?text='+msg,'_blank');
 });
 </script>
